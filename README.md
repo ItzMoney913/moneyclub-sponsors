@@ -31,6 +31,23 @@ can test it - replace it with your first real sponsor.
 - `color` - the group's colour (hex). The light lines, LED floor, screens and banner glow fade to it.
 - `hosts` - VRChat display names (exactly as written in VRChat) of the people allowed to start that group's night.
 
+## Automatic roles (no promoting needed)
+
+At the top of `sponsors.json`:
+
+```json
+"admins":     ["NameA", "NameB"],
+"staff":      ["SecurityName"],
+"bartenders": ["BartenderName"],
+```
+
+Anyone whose VRChat display name (exactly as shown in VRChat) is in one of these lists gets that role
+automatically as soon as they join ANY instance of the world - no one has to promote them.
+- `admins`: full admin (staff panels, VIP rooms, door, stage control, promoting others).
+- `staff`: security staff (door / check-in, staff booth).
+- `bartenders`: can use the bar.
+Remove a name to take the role away (it applies to people who join after the change).
+
 `managers` (top of the file) - VRChat display names of people YOU trust to turn on ANY group's night
 (the NEXT GROUP button). ItzMoneyy913 can always do it. Nobody else can - not instance owners, not promoted
 admins - so someone who makes their own instance of the world can't put up a sponsor's branding.

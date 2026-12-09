@@ -31,6 +31,11 @@ can test it - replace it with your first real sponsor.
 - `color` - the group's colour (hex). The light lines, LED floor, screens and banner glow fade to it.
 - `hosts` - VRChat display names (exactly as written in VRChat) of the people allowed to start that group's night.
 
+`managers` (top of the file) - VRChat display names of people YOU trust to turn on ANY group's night
+(the NEXT GROUP button). ItzMoneyy913 can always do it. Nobody else can - not instance owners, not promoted
+admins - so someone who makes their own instance of the world can't put up a sponsor's branding.
+Example: `"managers": ["TrustedStaff1", "TrustedStaff2"]`
+
 ## Adding a group after they pay on Patreon
 
 1. Add them to `sponsors.json` (next free slot = next position in the list).
@@ -46,7 +51,9 @@ middle, everyone after it moves up one slot, so move their images too - or just 
 - Everyone in that instance sees the takeover: group logo on all 12 glass banners, their flyer mixed into all
   the ad screens, their colour through the lights, and "THE MONEY CLUB PRESENTS <name>" on the marquee and gate sign.
 - **END HOST NIGHT** (the host or an admin) puts the club back to normal.
-- Admins (you, the instance owner, promoted admins) see **ADMIN: NEXT GROUP** to turn on any group's night themselves.
+- You (and anyone in `managers`) see **MANAGER: NEXT GROUP** to turn on any group's night yourselves.
+- A group's own listed hosts can start THEIR group's night in any instance (that's what they paid for).
+- **END HOST NIGHT** works for the host, managers, and the instance's admins (ending only removes branding).
 
 ## Setting up GitHub Pages (one time)
 

@@ -39,6 +39,9 @@ def call(method, path, body=None):
                 wait = float(json.loads(e.read() or b"{}").get("retry_after", 2))
                 time.sleep(wait + 0.25)
                 continue
+            print(f"Discord said {e.code} for {method} {path}: {e.read()[:300]!r}")
+            if "/members" in path and e.code == 403:
+                print("-> Turn on 'Server Members Intent' on the bot's page in the Discord Developer Portal.")
             raise
     raise RuntimeError("Discord kept rate limiting " + path)
 
